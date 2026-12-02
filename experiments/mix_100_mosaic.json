@@ -1,0 +1,14 @@
+{
+  "note": "Giữ nguyên bộ ảnh mix_100 và thử mosaic để xem thay đổi bối cảnh và tỉ lệ vật thể có giúp phát hiện vật nhỏ không.",
+  "real": 1,
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 0.35
+  }
+}

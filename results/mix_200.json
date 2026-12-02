@@ -1,0 +1,78 @@
+{
+  "name": "mix_200",
+  "seed": 0,
+  "config": {
+    "note": "Bổ sung 200 ảnh CARLA vào 30 ảnh thật để kiểm tra liệu bối cảnh mô phỏng có cải thiện AP50 trên ảnh thật.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 77,
+  "labels": "5cb8646cecc7",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 30,
+        "tp": 11,
+        "fp": 9,
+        "ap50": 28.5,
+        "recall": 36.7,
+        "precision": 55.0
+      },
+      "car": {
+        "support": 112,
+        "tp": 66,
+        "fp": 17,
+        "ap50": 68.5,
+        "recall": 58.9,
+        "precision": 79.5
+      },
+      "all": {
+        "support": 142,
+        "tp": 77,
+        "fp": 26,
+        "ap50": 48.5,
+        "recall": 54.2,
+        "precision": 74.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

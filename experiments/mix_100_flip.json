@@ -1,0 +1,14 @@
+{
+  "note": "Giữ nguyên 30 ảnh thật và 100 ảnh CARLA, dùng lật ngang để kiểm tra khả năng nhận vật thể ở cả hai phía làn đường.",
+  "real": 1,
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "note": "Giữ 100 ảnh CARLA nhưng chỉ lấy ảnh ban ngày để kiểm tra liệu thu hẹp chênh lệch ánh sáng có cải thiện AP50 ảnh thật.",
+  "real": 1,
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {}
+}

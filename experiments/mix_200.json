@@ -1,0 +1,12 @@
+{
+  "note": "Bổ sung 200 ảnh CARLA vào 30 ảnh thật để kiểm tra liệu bối cảnh mô phỏng có cải thiện AP50 trên ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,79 @@
+{
+  "name": "mix_100_day",
+  "seed": 0,
+  "config": {
+    "note": "Giữ 100 ảnh CARLA nhưng chỉ lấy ảnh ban ngày để kiểm tra liệu thu hẹp chênh lệch ánh sáng có cải thiện AP50 ảnh thật.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 65,
+  "labels": "5cb8646cecc7",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 30,
+        "tp": 12,
+        "fp": 12,
+        "ap50": 37.5,
+        "recall": 40.0,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 112,
+        "tp": 63,
+        "fp": 19,
+        "ap50": 64.0,
+        "recall": 56.2,
+        "precision": 76.8
+      },
+      "all": {
+        "support": 142,
+        "tp": 75,
+        "fp": 31,
+        "ap50": 50.8,
+        "recall": 52.8,
+        "precision": 70.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}
